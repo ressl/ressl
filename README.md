@@ -1,0 +1,22 @@
+# Robert Ressl
+
+I’m an AI systems engineer in Zürich. I work on LLM inference and on controlling what AI agents can do. At home, I use Home Assistant to measure everything from [heat pump efficiency](https://github.com/ressl/esphome-wpf7-wilo-bt) to espresso extraction.
+
+## Projects I maintain
+
+- [LLM inference recipes](https://github.com/ressl/llm-inference-recipes) — My six-GPU setup ran [two independent million-token contexts](https://github.com/ressl/llm-inference-recipes/blob/main/recipes/deepseek-v4.1-flash/6x-rtx-pro-6000-blackwell/benchmarks/fp4-cache.md). I publish the configurations, measurements and limits.
+- [MCP Firewall](https://github.com/ressl/mcp-firewall) — Apply policies to agent tool calls and keep a record of each decision.
+- [Paperless Archivist](https://github.com/ressl/paperless-archivist) — Extract metadata from scanned documents and review suggested changes in Paperless-ngx workflows.
+- [Rspamd Mammoth](https://github.com/ressl/rspamd-mammoth) — Combine email authentication signals with model predictions to flag spam and phishing in Rspamd.
+- [Ferriprint](https://github.com/ressl/ferriprint) — Let IPP clients print through existing CUPS queues and native drivers.
+- [MARO Model 1](https://github.com/ressl/maro-model-1) — Control an espresso machine from Home Assistant and compare pressure and flow curves. It works with my [Mahlkönig grinder integration](https://github.com/ressl/mahlkoenig-e64-ws).
+
+## Merged contributions
+
+I added Echo Wall Clock support to [LibreEcho-UI](https://github.com/aslater3/LibreEcho-UI/pull/553) and enabled it on second-generation Echo devices in [techo5](https://github.com/HuskerMinion/techo5/pull/722). Both changes were merged.
+
+## Experimental forks
+
+I maintain an [experimental vLLM fork](https://github.com/ressl/vllm) for testing DSpark across pipeline stages. The experiment is separate from the FP4 measurements above.
+
+[Website](https://ressl.ch/) · [Repositories excluding forks](https://github.com/ressl?tab=repositories&type=source) · [Merged contributions to other projects](https://github.com/search?q=is%3Apr+author%3Aressl+is%3Amerged+is%3Apublic+-user%3Aressl&type=pullrequests)
