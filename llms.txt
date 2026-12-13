@@ -1,0 +1,25 @@
+# Robert Ressl’s open source projects
+
+> Documentation for selected projects I maintain. Each link leads to a project index with a README, an agent guide and project-specific references.
+
+## AI systems and inference
+
+- [LLM Inference Recipes](https://ressl.github.io/llm-inference-recipes/llms.txt) — Hardware-specific language model inference recipes with pinned software, reproducible checks and measured limits.
+- [MCP Firewall](https://ressl.github.io/mcp-firewall/llms.txt) — A Python gateway for Model Context Protocol tool policies, human approvals and audit records.
+
+## Document and mail processing
+
+- [Paperless Archivist](https://ressl.github.io/paperless-archivist/llms.txt) — A Rust and React companion for reviewing OCR and metadata suggestions in Paperless-ngx, with optional document chat and automation.
+- [Rspamd Mammoth](https://ressl.github.io/rspamd-mammoth/llms.txt) — A Rust sidecar and a Lua postfilter that combine Rspamd mail signals with model predictions.
+
+## Home Assistant
+
+- [WPF 7 and Wilo with ESPHome](https://ressl.github.io/esphome-wpf7-wilo-bt/llms.txt) — An ESP32-S3 reads a Stiebel Eltron heat pump and a Wilo circulation pump for Home Assistant dashboards and heat-output estimates.
+- [MARO Model 1 for Home Assistant](https://ressl.github.io/maro-model-1/llms.txt) — Home Assistant integration for local control, optional MARO Home shot history, dashboard cards and espresso automations.
+- [Mahlkönig E64 WS for Home Assistant](https://ressl.github.io/mahlkoenig-e64-ws/llms.txt) — A Home Assistant custom integration for the E64 WS grinder, local telemetry, optional cloud sync, dashboard cards and Grind-by-Sync.
+
+## Printing, storage and audio
+
+- [Ferriprint](https://ressl.github.io/ferriprint/llms.txt) — A Rust IPP frontend that forwards print jobs to existing native CUPS queues on Linux.
+- [DS4246 Monitor](https://ressl.github.io/ds4246-monitor/llms.txt) — A Bash utility for Linux that monitors SES enclosure sensors, SMART disk health and system temperatures.
+- [XDR Display Duo](https://ressl.github.io/xdr-display-duo/llms.txt) — Swift tools and per-user macOS helpers that send stereo audio to two Studio Display XDRs and keep their volume controls in sync.
