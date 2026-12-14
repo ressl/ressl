@@ -13,7 +13,7 @@ I’m an AI systems engineer in Zürich. I work on LLM inference and on controll
 
 I also maintain [DS4246 Monitor](https://github.com/ressl/ds4246-monitor) for Linux disk enclosures and [XDR Display Duo](https://github.com/ressl/xdr-display-duo) for stereo audio across two displays on macOS.
 
-The [project index for AI agents](https://raw.githubusercontent.com/ressl/ressl/main/llms.txt) links to setup instructions, repository guides and test commands by project.
+Browse the project pages in [English](https://ressl.ch/projects/) or [German](https://ressl.ch/de/projects/). The [project index for AI agents](https://raw.githubusercontent.com/ressl/ressl/main/llms.txt) links to setup instructions, repository guides and test commands by project.
 
 ## Merged contributions
 
@@ -25,4 +25,4 @@ I also contributed to Chef’s [Ohai](https://github.com/chef/ohai/pull/1303) an
 
 I maintain an [experimental vLLM fork](https://github.com/ressl/vllm) for testing DSpark across pipeline stages. The experiment is separate from the FP4 measurements above.
 
-[Website](https://ressl.ch/) · [Current projects](https://github.com/search?q=user%3Aressl+is%3Apublic+archived%3Afalse+-repo%3Aressl%2Fressl+-repo%3Aressl%2F.github&type=repositories) · [Project archive](https://github.com/search?q=user%3Aressl+is%3Apublic+archived%3Atrue&type=repositories) · [Merged contributions to other projects](https://github.com/search?q=is%3Apr+author%3Aressl+is%3Amerged+is%3Apublic+-user%3Aressl&type=pullrequests)
+[Website](https://ressl.ch/) · [Current projects](https://github.com/search?q=user%3Aressl+is%3Apublic+fork%3Afalse+archived%3Afalse+-repo%3Aressl%2Fressl+-repo%3Aressl%2F.github&type=repositories) · [Project archive](https://github.com/search?q=user%3Aressl+is%3Apublic+archived%3Atrue&type=repositories) · [Merged contributions to other projects](https://github.com/search?q=is%3Apr+author%3Aressl+is%3Amerged+is%3Apublic+-user%3Aressl&type=pullrequests)
